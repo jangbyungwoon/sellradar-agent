@@ -28,5 +28,15 @@
       ]
     },
     "payment_handlers": {}
-  }
+  },
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "xhCFXLWXtsZJGL60XXMOh3v9b3WDNIqk2X88Fd9RXdI",
+      "kid": "2VgJsSXidPNFESzNQaCKs4h8PlxlWpWzG2NIAHiz1-o",
+      "use": "sig",
+      "alg": "EdDSA"
+    }
+  ]
 }
